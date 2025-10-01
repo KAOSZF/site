@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Tropicália</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Descubra a Tropicália: movimento cultural brasileiro dos anos 60 que revolucionou a música e a arte. Conheça sua história, galeria e entre em contato.">
+
+  <!-- Fontes e Estilos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header class="p-4 border-bottom shadow-sm">
+    <nav class="container navbar navbar-expand-lg navbar-light justify-content-between">
+      <a href="#inicio" class="navbar-brand">
+        <img src="img/logo.png" class="nav-img" alt="Logo Tropicália" loading="lazy">
+      </a>
+
+      <!-- Menu principal -->
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Acessibilidade -->
+      <div id="acessibilidade" class="ms-3">
+        <button id="botao-acessibilidade" class="btn btn-outline-primary fw-bold" aria-expanded="false" aria-controls="opcoes-acessibilidade">
+          Acessibilidade
+        </button>
+        <div id="opcoes-acessibilidade" class="d-flex gap-2 mt-2 visually-hidden">
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar fonte">A+</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir fonte">A-</button>
+          <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alternar contraste">
+            <i class="bi bi-shadows"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="container my-5">
+
+    <!-- Seção Início -->
+    <section id="inicio" class="text-center my-5">
+      <div class="inicio-fundo d-flex flex-column flex-lg-row justify-content-between align-items-center">
+        <div class="mb-4 mb-lg-0 text-lg-start">
+          <h1 class="display-4 text-white fst-italic fw-bold">Boas-vindas a</h1>
+          <img src="img/logo-2.png" alt="Logo Tropicália decorativa" class="mb-3 img-fluid" width="563" height="278" loading="lazy">
+          <a href="#tropicalia" class="btn btn-primary btn-lg fw-semibold">Quero conhecer!</a>
+        </div>
+        <figure>
+          <img src="img/lossy-page1-640px-Os_Mutantes.tif (1).png" 
+               alt="Os Mutantes: três pessoas cantando em um microfone" 
+               title="Os mutantes - CC0 Domínio Público / Acervo Arquivo Nacional"
+               class="img-fluid rounded-3 shadow">
+          <figcaption class="visually-hidden">Foto do grupo Os Mutantes</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Seção Tropicália -->
+    <section id="tropicalia" class="my-5 py-5" tabindex="0" aria-label="Seção explicativa sobre a Tropicália">
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+          <img src="img/image (1).png" class="rounded-pill img-fluid shadow" width="273" height="331" alt="Retrato de artista da Tropicália" loading="lazy">
+        </div>
+        <div class="col-md-8">
+          <h2>O que foi a Tropicália?</h2>
+          <p class="p-2">
+            A Tropicália, também conhecida como Tropicalismo, foi um movimento cultural
+            brasileiro que surgiu na década de 1960, com auge entre 1967 e 1968. Abrangeu
+            música, cinema, teatro e artes plásticas, misturando a cultura brasileira tradicional
+            com influências estrangeiras, especialmente do rock e da música pop.
+            <small class="d-block fst-italic">Fonte: Site Toda a Matéria</small>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria" class="py-5" tabindex="0" aria-label="Galeria de imagens da Tropicália">
+      <h2 class="text-center mb-4">Galeria</h2>
+      <div class="container">
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Jorge_Ben_e_o_Trio_Mocotó_no_Teatro_da_Lagoa,_1971.tif.jpg" 
+                 class="img-fluid rounded-4 shadow-sm" alt="Jorge Ben e o Trio Mocotó em apresentação" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Os_Mutantes_2.tif.jpg" 
+                 class="img-fluid rounded-4 shadow-sm" alt="Os Mutantes em show" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Gilberto_Gil_nos_anos_1960.tif.jpg" 
+                 class="img-fluid rounded-4 shadow-sm" alt="Gilberto Gil nos anos 1960" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/lossy-page1-640px-Caetano_Veloso_no_III_Festival_da_Música_Popular.tif.jpg" 
+                 class="img-fluid rounded-4 shadow-sm" alt="Caetano Veloso em festival de música popular" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="py-5">
+      <div class="container">
+        <div class="col-lg-8 mx-auto bg-light p-5 rounded-4 shadow-sm">
+          <h2 class="mb-3 text-center">Entre em contato</h2>
+          <form>
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3" placeholder="Digite seu nome completo" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3" placeholder="Digite seu e-mail" required>
+            </div>
+            <div class="mb-3">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-3" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="text-center p-4 bg-dark text-light">
+    <p class="mb-2">Acesse nossas redes:</p>
+    <div class="fs-4">
+      <a href="#" class="text-light me-3"><i class="bi bi-whatsapp"></i></a>
+      <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-light"><i class="bi bi-tiktok"></i></a>
+    </div>
+    <p class="mt-3 small fst-italic">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
